@@ -14,3 +14,5 @@ int main(){
    float average = Sum/size;
    cout << average;
 }
+
+//I am aqib and i added these lines in this code to test the git functionality
